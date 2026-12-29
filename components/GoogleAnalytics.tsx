@@ -1,10 +1,10 @@
 import Script from "next/script";
 
-// bodysignals.org — replace with the real GA4 Measurement ID from analytics.google.com
-const GA_ID = "G-XXXXXXX";
+// bodysignals.org — GA4 Measurement ID
+const GA_ID = "G-65FNTMWVGX";
 
 export function GoogleAnalytics() {
-  // Safety guard: renders nothing until a real ID is set, so this is safe to merge/deploy early.
+  // Safety guard: renders nothing if the ID is missing/placeholder.
   if (!GA_ID || GA_ID.includes("XXX")) return null;
   return (
     <>
