@@ -172,6 +172,15 @@ export function Footer() {
             © {new Date().getFullYear()} BodySignals. For informational purposes
             only. Not medical advice.
           </p>
+          <div className="mt-4">
+            <p className="text-slate-500 text-xs mb-1">Part of the AI for Canadians network</p>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-slate-500 text-xs">
+              <a href="https://aiforcanadians.org" className="hover:text-slate-300 transition-colors">AI for Canadians</a>
+              <a href="https://behindtheai.org" className="hover:text-slate-300 transition-colors">Behind the AI</a>
+              <a href="https://impactnorth.org" className="hover:text-slate-300 transition-colors">ImpactNorth AI</a>
+              <a href="https://buildshare.org" className="hover:text-slate-300 transition-colors">BuildShare</a>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
